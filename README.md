@@ -35,7 +35,7 @@ Whether you are working on small projects or larger codebases, IDEe aims to keep
 ## Screenshots
 
 <p align="center">
-  <img src="docs/media/idee-main.png" alt="IDEe showing its code editor, project explorer, tabs and integrated output panel" width="100%">
+  <img src="media/idee-main.png"
 </p>
 
 <p align="center">
