@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=IDEe
+Comment=IDE leggero in C++ con GTK 4
+Exec=IDEe %F
+Icon=idee
+Terminal=false
+Categories=Development;IDE;TextEditor;
+MimeType=text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-python;text/x-java;text/plain;
+StartupWMClass=IDEe
