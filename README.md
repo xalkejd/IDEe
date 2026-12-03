@@ -35,17 +35,11 @@ Whether you are working on small projects or larger codebases, IDEe aims to keep
 ## Screenshots
 
 <p align="center">
-  <img src="docs/media/idee-main.png" alt="IDEe Main Interface" width="90%">
+  <img src="docs/media/idee-main.png" alt="IDEe showing its code editor, project explorer, tabs and integrated output panel" width="100%">
 </p>
 
 <p align="center">
-  <i>The IDEe development environment</i>
-</p>
-
-## Demo
-
-<p align="center">
-  <img src="docs/media/idee-demo.gif" alt="IDEe Animated Demo" width="90%">
+  <i>IDEe — Code editing and program execution in one environment.</i>
 </p>
 
 ## Features
